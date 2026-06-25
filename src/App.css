@@ -1,0 +1,14 @@
+nav ul {
+  display: block;
+  margin: 16px 0;
+  padding-left: 40px;
+}
+
+nav li {
+  display: list-item;
+  list-style: disc;
+}
+
+nav a {
+  white-space: nowrap;
+}
