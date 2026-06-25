@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Header from "./components/Header";
 import Nav from "./components/Nav";
 import Figure from "./components/Figure";
@@ -29,10 +30,16 @@ function App() {
       desc: "Work 4 description",
     },
   ];
+
+  const [id, setId] = useState(1);
+
+  const work = works.find(item => item.id === id);
+
   return (
     <>
       <Header />
-      <Nav data={works} /> <Figure />
+      <Nav data={works} />
+      <Figure data={work} />
     </>
   );
 }
