@@ -38,8 +38,7 @@ function App() {
   return (
     <>
       <Header />
-      <Nav data={works} />
-      <Figure data={work} />
+      <Nav data={works} onChangeMode={id => setId(id)} /> <Figure data={work} />
     </>
   );
 }

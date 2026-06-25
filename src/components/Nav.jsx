@@ -1,10 +1,18 @@
-function Nav({ data }) {
+function Nav({ data, onChangeMode }) {
   return (
     <nav>
       <ul>
         {data.map(work => (
           <li key={work.id}>
-            <a href="">{work.title}</a>
+            <a
+              href=""
+              onClick={e => {
+                e.preventDefault();
+                onChangeMode(work.id);
+              }}
+            >
+              {work.title}
+            </a>{" "}
           </li>
         ))}
       </ul>

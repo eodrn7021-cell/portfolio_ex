@@ -1,8 +1,8 @@
-function Figure() {
+function Figure({ data }) {
   return (
     <figure>
-      <img alt="img-1" src="/images/img-1.jpg" />
-      <figcaption>Work 1 description</figcaption>
+      <img alt={data.title} src={data.url} />
+      <figcaption>{data.desc}</figcaption>
     </figure>
   );
 }
