@@ -33,7 +33,7 @@ function App() {
 
   const [id, setId] = useState(1);
 
-  const work = works.find(item => item.id === id);
+  const work = works.find(w => w.id === id);
 
   return (
     <>
