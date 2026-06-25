@@ -1,14 +1,48 @@
 nav ul {
-  display: block;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+nav button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+nav button.active {
+  background: black;
+  color: white;
+  font-weight: 700;
+}
+
+.work-controls {
+  display: flex;
+  gap: 8px;
   margin: 16px 0;
-  padding-left: 40px;
 }
 
-nav li {
-  display: list-item;
-  list-style: disc;
+.work-controls button {
+  padding: 8px 12px;
+  cursor: pointer;
 }
 
-nav a {
-  white-space: nowrap;
+figure {
+  margin: 24px 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: 220px;
+  object-fit: contain;
+}
+
+figcaption {
+  margin-top: 12px;
+  font-size: 16px;
 }
